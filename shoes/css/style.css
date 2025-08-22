@@ -1,0 +1,317 @@
+/* style.css - USER PANEL MODERN LOOK */
+
+:root {
+   --primary-color: #0600b8;
+   --secondary-color: #d0e8f2; /* changed from #dfe6e9 to a lighter pastel blue */
+   --accent-color: #0984e3;
+   --bg-color: #e6f0fa; /* changed from #f9f9f9 to soft pastel blue */
+   --text-color: #2d3436;
+   --white: #fff;
+   --shadow: 0 4px 12px rgba(232, 74, 12, 0.1);
+}
+
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   font-family: 'Poppins', sans-serif;
+}z
+body {
+   background-color: var(--bg-color);
+   color: var(--text-color);
+   line-height: 1.6;
+}
+
+
+a {
+   text-decoration: none;
+   color: var(--accent-color);
+}
+
+.container {
+   max-width: 1200px;
+   margin: 2rem auto;
+   padding: 1rem;
+}
+
+/* Header */
+.header {
+   background-color: #D2B48C;
+   color: var(--white);
+   padding: 1rem 2rem;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   box-shadow: var(--shadow);
+   border-bottom: 3px solid var(--accent-color);
+}
+
+.header a {
+   color: var(--white);
+   margin-left: 1.5rem;
+   font-weight: bold;
+}
+
+/* Hero / Heading */
+.heading {
+   background:br;
+   padding: 2rem;
+   text-align: center;
+   color: var(--white);
+   font-size: 1.8rem;
+   font-weight: 600;
+   border-radius: 0 0 20px 20px;
+   margin-bottom: 2rem;
+}
+
+/* Search Bar */
+.search-form {
+   display: flex;
+   justify-content: center;
+   margin-bottom: 2rem;
+}
+
+.search-form input[type="text"] {
+   padding: 0.7rem 1rem;
+   width: 300px;
+   border: 2px solid var(--primary-color);
+   border-radius: 8px 0 0 8px;
+   outline: none;
+}
+
+.search-form input[type="submit"] {
+   padding: 0.7rem 1.2rem;
+   background-color: var(--accent-color);
+   border: none;
+   color: white;
+   border-radius: 0 8px 8px 0;
+   cursor: pointer;
+}
+
+/* Product Section */
+.products .box-container {
+   display: grid;
+   grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+   gap: 2rem;
+   padding: 0 1rem;
+}
+
+
+.products .box {
+   height: 400px; /* adjust to fit your image + text */
+   overflow: hidden;
+   display: flex;
+   flex-direction: column;
+   justify-content: space-between;
+}
+
+.products .description {
+   max-height: 60px;
+   overflow: hidden;
+   text-overflow: ellipsis;
+   font-size: 14px;
+   color: #555;
+   line-height: 1.4em;
+}
+
+.products .box:hover {
+   transform: translateY(-5px);
+}
+
+.products .box .image {
+   height: 180px;
+   width: 100%;
+   object-fit: cover;
+   border-radius: 5px;
+}
+
+
+.products .name {
+   font-size: 1.1rem;
+   font-weight: 600;
+   margin-bottom: 0.5rem;
+}
+
+.products .price {
+   color: var(--primary-color);
+   font-weight: bold;
+   margin-bottom: 0.7rem;
+}
+
+.qty {
+   width: 60px;
+   padding: 0.4rem;
+   margin: 0.5rem 0;
+}
+
+/* Buttons */
+.btn, .option-btn {
+   display: inline-block;
+   padding: 0.5rem 1rem;
+   margin: 0.3rem;
+   border-radius: 6px;
+   border: none;
+   cursor: pointer;
+   transition: background 0.3s;
+   font-size: 0.9rem;
+}
+
+.btn {
+   background-color: var(--primary-color);
+   color: white;
+}
+
+.option-btn {
+   background-color: var(--accent-color);
+   color: white;
+}
+
+.btn:hover, .option-btn:hover {
+   opacity: 0.9;
+}
+
+/* Empty Message */
+.empty {
+   text-align: center;
+   font-size: 1.1rem;
+   color: #999;
+   margin: 2rem 0;
+}
+
+
+
+/* Fix: Remove stray character */
+z {
+   display: none;
+}
+
+/* Navigation Bar - Responsive & Modern */
+.navbar ul {
+   list-style: none;
+   display: flex;
+   gap: 20px;
+   padding: 0;
+   margin: 0;
+}
+
+.navbar a {
+   color: var(--white);
+   font-size: 1rem;
+   font-weight: 500;
+   transition: color 0.3s;
+}
+
+.navbar a:hover {
+   color: var(--accent-color);
+   text-decoration: underline;
+}
+
+/* Icons */
+.icons {
+   display: flex;
+   gap: 20px;
+   align-items: center;
+}
+
+.icons a,
+.icons .fas {
+   color: var(--white);
+   font-size: 1.2rem;
+   position: relative;
+   cursor: pointer;
+}
+
+.icons span {
+   position: absolute;
+   top: -10px;
+   right: -10px;
+   background-color: red;
+   color: white;
+   font-size: 10px;
+   padding: 2px 6px;
+   border-radius: 50%;
+}
+
+/* User Account Box */
+.account-box {
+   position: absolute;
+   top: 70px;
+   right: 30px;
+   background-color: var(--white);
+   color: var(--text-color);
+   padding: 1rem 1.5rem;
+   border-radius: 8px;
+   box-shadow: var(--shadow);
+   min-width: 200px;
+   display: none;
+   z-index: 999;
+}
+
+.account-box.active {
+   display: block;
+}
+
+.account-box p {
+   margin: 0.5rem 0;
+   font-size: 0.9rem;
+}
+
+.account-box .delete-btn {
+   background-color: #e74c3c;
+   color: white;
+   padding: 0.4rem 0.8rem;
+   border-radius: 4px;
+   display: inline-block;
+   margin-top: 0.8rem;
+   font-size: 0.9rem;
+}
+
+.account-box .delete-btn:hover {
+   background-color: #c0392b;
+}
+
+/* Responsive Menu Icon */
+#menu-btn {
+   display: none;
+   font-size: 1.5rem;
+   color: var(--white);
+   cursor: pointer;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+   .navbar ul {
+      flex-direction: column;
+      background-color: var(--primary-color);
+      position: absolute;
+      top: 70px;
+      left: 0;
+      right: 0;
+      display: none;
+      padding: 1rem 2rem;
+   }
+
+   .navbar ul.active {
+      display: flex;
+   }
+
+   #menu-btn {
+      display: block;
+   }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

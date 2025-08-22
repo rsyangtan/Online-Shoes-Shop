@@ -1,0 +1,56 @@
+/* HEADER */
+.header {
+    background: #fff4e3;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+.header .flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+}
+.header .logo {
+    font-size: 32px;
+    font-weight: bold;
+    color: brown;
+    font-family: 'Fontdiner Swanky', cursive;
+}
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+.navbar a {
+    text-decoration: none;
+    color: #5a3d1e;
+    font-weight: 500;
+    transition: 0.3s;
+}
+.navbar a:hover {
+    color: #d2691e;
+}
+.icons {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.icons i {
+    font-size: 1.3rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.icons i:hover {
+    color: #d2691e;
+}
+
+/* FOOTER */
+footer {
+    background: #fff4e3;
+    text-align: center;
+    padding: 1.5rem 0;
+    margin-top: 3rem;
+    color: #5a3d1e;
+}
